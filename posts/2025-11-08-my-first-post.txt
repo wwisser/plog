@@ -1,0 +1,14 @@
+My First Post
+
+Hello world! This is my first blog post on my personal web page.
+It's all just plain and simple text, no fancy sugar.
+If you're a fan of simplicity, this template might be for you.
+
+Over time, more bloated and overly complicated blogging systems have emerged.
+I believe if you just want to put your thoughts into the web and share them, not much is needed:
+
+- A simple text file for each post
+- A JSON file to list the posts (mostly used internally to support simple file web servers)
+- A basic HTML template to render the posts
+
+Enjoy!
