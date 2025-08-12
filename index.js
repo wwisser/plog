@@ -19,6 +19,8 @@ httpRequest.onloadend = (_) => {
 
   if (index.posts) {
     const postsContainer = document.getElementById('posts-container');
+    index.posts.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+
     index.posts.forEach(post => {
       const postElement = document.createElement('div');
 
@@ -30,12 +32,12 @@ httpRequest.onloadend = (_) => {
       dateElement.textContent = post.date;
       postElement.appendChild(dateElement);
 
+      postsContainer.appendChild(postElement);
+
       loadPost(post.file, (content) => {
         const contentElement = document.createElement('div');
         contentElement.innerText = content;
         postElement.appendChild(contentElement);
-
-        postsContainer.appendChild(postElement);
       });
     });
   } else {
